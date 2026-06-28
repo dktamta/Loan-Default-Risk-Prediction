@@ -131,6 +131,7 @@ Example visualizations include:
 
 ![fico](images/fico.png)
 ![fico notfully](images/fico_notfullypaid.png)
+![loan purpose](images/loan_purpose.png)
 ![jointplot](images/jointplot.png)
 ![credit policy](images/fico_interest_rate_creditpolicy.png)
 
